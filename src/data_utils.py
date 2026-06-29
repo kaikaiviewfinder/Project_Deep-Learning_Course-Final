@@ -3,10 +3,10 @@ import json
 import os
 import random
 from collections import defaultdict
-from typing import Dict, List, Tuple
+from typing import Dict, List, Set, Tuple
 
 import torch
-from PIL import Image
+from PIL import Image, UnidentifiedImageError
 from torch.nn.utils.rnn import pad_sequence
 from torch.utils.data import Dataset
 from torchvision import transforms
@@ -14,7 +14,16 @@ from torchvision import transforms
 from .text_utils import Vocabulary
 
 
-def read_caption_file(captions_file: str, image_dir: str) -> Dict[str, List[str]]:
+def _is_readable_image(image_path: str) -> bool:
+    try:
+        with Image.open(image_path) as image:
+            image.verify()
+        return True
+    except (OSError, UnidentifiedImageError):
+        return False
+
+
+def read_caption_file(captions_file: str, image_dir: str, validate_images: bool = True) -> Dict[str, List[str]]:
     """Read captions.txt in CSV format: image,caption."""
     if not os.path.exists(captions_file):
         raise FileNotFoundError(f"captions file not found: {captions_file}")
@@ -22,6 +31,9 @@ def read_caption_file(captions_file: str, image_dir: str) -> Dict[str, List[str]
         raise FileNotFoundError(f"image directory not found: {image_dir}")
 
     captions_by_image = defaultdict(list)
+    skipped_missing = 0
+    skipped_invalid = []
+    invalid_images: Set[str] = set()
     with open(captions_file, "r", encoding="utf-8-sig", newline="") as f:
         reader = csv.DictReader(f)
         if "image" not in reader.fieldnames or "caption" not in reader.fieldnames:
@@ -32,11 +44,25 @@ def read_caption_file(captions_file: str, image_dir: str) -> Dict[str, List[str]
             if not image_name or not caption:
                 continue
             image_path = os.path.join(image_dir, image_name)
-            if os.path.exists(image_path):
-                captions_by_image[image_name].append(caption)
+            if not os.path.exists(image_path):
+                skipped_missing += 1
+                continue
+            if image_name in invalid_images:
+                continue
+            if validate_images and image_name not in captions_by_image and not _is_readable_image(image_path):
+                skipped_invalid.append(image_name)
+                invalid_images.add(image_name)
+                continue
+            captions_by_image[image_name].append(caption)
 
     if not captions_by_image:
         raise RuntimeError("No valid image-caption pairs found. Check image names and paths.")
+    if skipped_missing:
+        print(f"Warning: skipped {skipped_missing} captions with missing image files.")
+    if skipped_invalid:
+        preview = ", ".join(skipped_invalid[:10])
+        more = "" if len(skipped_invalid) <= 10 else f", ... (+{len(skipped_invalid) - 10} more)"
+        print(f"Warning: skipped {len(skipped_invalid)} unreadable image files: {preview}{more}")
     return dict(captions_by_image)
 
 
