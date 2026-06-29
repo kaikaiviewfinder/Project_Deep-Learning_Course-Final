@@ -1,0 +1,13 @@
+Warning: skipped 6185 captions with missing image files.
+Warning: skipped 1 unreadable image files: 7874105626.jpg
+generate:   0%|          | 0/48 [00:00<?, ?it/s]generate:   2%|▏         | 1/48 [00:01<00:55,  1.18s/it]generate:   6%|▋         | 3/48 [00:01<00:16,  2.78it/s]generate:  10%|█         | 5/48 [00:01<00:09,  4.75it/s]generate:  15%|█▍        | 7/48 [00:01<00:08,  4.87it/s]generate:  17%|█▋        | 8/48 [00:02<00:08,  4.48it/s]generate:  19%|█▉        | 9/48 [00:02<00:07,  5.03it/s]generate:  21%|██        | 10/48 [00:02<00:08,  4.50it/s]generate:  23%|██▎       | 11/48 [00:02<00:07,  5.03it/s]generate:  25%|██▌       | 12/48 [00:02<00:07,  4.60it/s]generate:  27%|██▋       | 13/48 [00:03<00:06,  5.10it/s]generate:  29%|██▉       | 14/48 [00:03<00:07,  4.68it/s]generate:  31%|███▏      | 15/48 [00:03<00:06,  5.13it/s]generate:  33%|███▎      | 16/48 [00:03<00:06,  4.65it/s]generate:  35%|███▌      | 17/48 [00:03<00:06,  5.11it/s]generate:  38%|███▊      | 18/48 [00:04<00:06,  4.72it/s]generate:  40%|███▉      | 19/48 [00:04<00:05,  5.31it/s]generate:  42%|████▏     | 20/48 [00:04<00:05,  4.76it/s]generate:  44%|████▍     | 21/48 [00:04<00:05,  5.40it/s]generate:  46%|████▌     | 22/48 [00:05<00:05,  4.40it/s]generate:  48%|████▊     | 23/48 [00:05<00:05,  4.74it/s]generate:  50%|█████     | 24/48 [00:05<00:05,  4.39it/s]generate:  52%|█████▏    | 25/48 [00:05<00:04,  4.91it/s]generate:  54%|█████▍    | 26/48 [00:05<00:05,  4.26it/s]generate:  58%|█████▊    | 28/48 [00:06<00:04,  4.37it/s]generate:  62%|██████▎   | 30/48 [00:06<00:03,  4.60it/s]generate:  67%|██████▋   | 32/48 [00:07<00:03,  4.68it/s]generate:  71%|███████   | 34/48 [00:07<00:03,  4.66it/s]generate:  75%|███████▌  | 36/48 [00:08<00:02,  4.67it/s]generate:  79%|███████▉  | 38/48 [00:08<00:02,  4.75it/s]generate:  83%|████████▎ | 40/48 [00:08<00:01,  4.83it/s]generate:  88%|████████▊ | 42/48 [00:09<00:01,  4.89it/s]generate:  92%|█████████▏| 44/48 [00:09<00:00,  4.71it/s]generate:  96%|█████████▌| 46/48 [00:10<00:00,  4.75it/s]generate: 100%|██████████| 48/48 [00:10<00:00,  5.21it/s]                                                         Model: baseline
+Split: test, images evaluated: 3055
+Metrics:
+  BLEU-1: 0.4733
+  BLEU-2: 0.2895
+  BLEU-3: 0.1806
+  BLEU-4: 0.1199
+  ROUGE-L: 0.3395
+  METEOR-lite: 0.2850
+  CIDEr-lite: 0.1168
+Evaluation outputs saved in: outputs/baseline/eval

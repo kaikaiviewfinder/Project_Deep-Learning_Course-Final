@@ -1,0 +1,80 @@
+[1] Image: 2921806371.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: A man wearing a green coat and plaid scarf , is wearing spectacles and reading a book behind a blue backdrop .
+Reference 2: A man wearing glasses and a coat and checkered scarf is holding a book , saying something .
+Reference 3: A man with glasses , a coat and scarf stands in front of a blue wall with an open book .
+Reference 4: A man in a gray coat and checkered scarf holds an open book .
+Reference 5: a man wearing a coat and scarf reads aloud on stage .
+
+[2] Image: 1252210354.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: A young man , with billowy red-hair , lines up his shot of the 9 ball on a pool table .
+Reference 2: A young man playing nine ball billiards is aiming for the nine ball .
+Reference 3: A young man with ginger hour is playing a game of pool .
+Reference 4: A young man lining up his shot in a game of pool .
+Reference 5: A young man is shooting pool .
+
+[3] Image: 84824317.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: A muscular man sitting on the ground cutting fruit in half with a machete .
+Reference 2: A man sitting on the ground carving a green coconut with a large knife .
+Reference 3: A man with a machete sitting and cutting a piece of fruit .
+Reference 4: A man sits in his blue shorts while holding a large knife .
+Reference 5: An African American man is skinning fruit with a machete .
+
+[4] Image: 2214132302.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: A woman in red with a black headband running on a street with three other people in the background .
+Reference 2: A woman in an orange jacket and orange glasses is jogging .
+Reference 3: A woman in a red jacket and orange glasses is jogging .
+Reference 4: A woman in orange sunglasses jogs .
+Reference 5: A lady in orange is running .
+
+[5] Image: 1414911626.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: Red white and blue SUV patrolling the beach and shoreline on a cloudy day while seagulls walk in the sand .
+Reference 2: A red , white , and blue security vehicle is driving down a rocky beach toward some birds on a cloudy day .
+Reference 3: A truck driving along a beach near a flock of seagulls .
+Reference 4: Orange SUV drive by the shore .
+Reference 5: A car parked at the beach .
+
+[6] Image: 5075763701.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: A bicycle racer slides down the hill toward a flag while spectators watch along the tree lined route .
+Reference 2: A person on a bike laying on a small dirt road with several other people in the background .
+Reference 3: A bike rider on his side on a dirt road with people watching .
+Reference 4: A motocross rider in the process of wiping out at a race .
+Reference 5: A BMX biker is on a course .
+
+[7] Image: 2944553914.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: A group of children are standing in a classroom , with their right hands up in the air , and their left hands holding their right leg up behind their backs .
+Reference 2: kids in day care are dancing or taking dance lessons .
+Reference 3: A classroom of young children holding a pose .
+Reference 4: A group of school children practice dancing .
+Reference 5: Group practices some cultural dances .
+
+[8] Image: 4733026482.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: A group of people are gathered on a street covered with smoke .
+Reference 2: A crowd is standing on a road in between tall buildings .
+Reference 3: Uniformed people and passersby are walking on a street .
+Reference 4: People protesting for a cause in the early morning .
+Reference 5: People are gathered outside during a storm .
+
+[9] Image: 3953382308.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: Here is a picture of the side of an airplane where the linen and garbage is being thrown out .
+Reference 2: A pile of bags full of objects that have either came out of or go in the airplane .
+Reference 3: The man threw the filled trash bags from the plane down to the tarmac below .
+Reference 4: An older man tosses plastic bags down a staircase , attacked to a plane .
+Reference 5: Two airport employees work clearing out laundry from a plane .
+
+[10] Image: 3392914685.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: Three young students sitting at tables in the library working on homework .
+Reference 2: A boy and a girl chatting at a table in a high school library
+Reference 3: Students studying and talking inside of a library .
+Reference 4: High school kids studying in a library .
+Reference 5: Two students studying in the library .
+

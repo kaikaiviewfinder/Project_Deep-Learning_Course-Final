@@ -1,0 +1,44 @@
+Warning: skipped 6185 captions with missing image files.
+Warning: skipped 1 unreadable image files: 7874105626.jpg
+generate:   0%|          | 0/1 [00:00<?, ?it/s]generate: 100%|██████████| 1/1 [00:00<00:00,  1.53it/s]                                                       [1] 2921806371.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference: A man wearing a green coat and plaid scarf , is wearing spectacles and reading a book behind a blue backdrop .
+
+[2] 1252210354.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference: A young man , with billowy red-hair , lines up his shot of the 9 ball on a pool table .
+
+[3] 84824317.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference: A muscular man sitting on the ground cutting fruit in half with a machete .
+
+[4] 2214132302.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference: A woman in red with a black headband running on a street with three other people in the background .
+
+[5] 1414911626.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference: Red white and blue SUV patrolling the beach and shoreline on a cloudy day while seagulls walk in the sand .
+
+[6] 5075763701.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference: A bicycle racer slides down the hill toward a flag while spectators watch along the tree lined route .
+
+[7] 2944553914.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference: A group of children are standing in a classroom , with their right hands up in the air , and their left hands holding their right leg up behind their backs .
+
+[8] 4733026482.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference: A group of people are gathered on a street covered with smoke .
+
+[9] 3953382308.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference: Here is a picture of the side of an airplane where the linen and garbage is being thrown out .
+
+[10] 3392914685.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference: Three young students sitting at tables in the library working on homework .
+
+Examples image saved: outputs/attention/examples_10.png
+Examples text saved: outputs/attention/examples_10.txt

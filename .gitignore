@@ -1,0 +1,20 @@
+
+# Local dataset
+Flickr30k/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Large model checkpoints
+outputs/**/*.pth
+
+# Local packaged archives
+project_run_results_*.tar.gz
+
+# Accidental local files
+3.11.1
+shell
+python_source_files.logpyenv
+addfile.txt

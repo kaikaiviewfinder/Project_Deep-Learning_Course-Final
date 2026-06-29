@@ -1,0 +1,10 @@
+Comparison:
+BLEU-1: CNN+LSTM=0.4733, CNN+Attention+LSTM=0.5243, diff=0.0510
+BLEU-2: CNN+LSTM=0.2895, CNN+Attention+LSTM=0.3203, diff=0.0308
+BLEU-3: CNN+LSTM=0.1806, CNN+Attention+LSTM=0.1842, diff=0.0036
+BLEU-4: CNN+LSTM=0.1199, CNN+Attention+LSTM=0.1155, diff=-0.0044
+ROUGE-L: CNN+LSTM=0.3395, CNN+Attention+LSTM=0.3509, diff=0.0113
+METEOR-lite: CNN+LSTM=0.2850, CNN+Attention+LSTM=0.2775, diff=-0.0075
+CIDEr-lite: CNN+LSTM=0.1168, CNN+Attention+LSTM=0.0965, diff=-0.0202
+Saved: outputs/model_comparison.csv
+Saved: outputs/model_comparison.png

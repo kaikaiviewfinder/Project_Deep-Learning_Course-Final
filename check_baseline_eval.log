@@ -1,0 +1,6 @@
+total 12M
+-rw-r--r-- 1 root root  11M Jun 29 03:48 caption_examples_grid.png
+-rw-r--r-- 1 root root 4.9K Jun 29 03:48 caption_examples.txt
+-rw-r--r-- 1 root root  54K Jun 29 03:48 metrics_bar.png
+-rw-r--r-- 1 root root  240 Jun 29 03:48 metrics.json
+-rw-r--r-- 1 root root 1.2M Jun 29 03:48 predictions.csv

@@ -1,0 +1,80 @@
+[1] Image: 5576659557.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: There are a man and a woman sitting down with a door and a window behind them .
+Reference 2: A dark-skinned woman and a man are sorting through green vegetables .
+Reference 3: Two people sitting near a door , Holding bowls on their laps .
+Reference 4: An older women is preparing a meal in an African country .
+Reference 5: A man and a woman shelling peas outside of an old house .
+
+[2] Image: 3590593467.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: A racing motorcycle rider has fallen off his bike and is sliding on the ground while another rider is driving behind .
+Reference 2: There is one person on a motorcycle and one person who has fallen on the ground .
+Reference 3: There is one person on a racing motorcycle and one person on the ground .
+Reference 4: Two motorcycle racers on a track , one without his motorcycle .
+Reference 5: dirt bike racing one guy on ground
+
+[3] Image: 2930902521.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: A man wearing a white tank top and a white hard hat is holding two pieces of pipe at a construction site .
+Reference 2: A man wearing a white hard hat is lifting two pieces of rebar .
+Reference 3: A man in a white shirt and hard hat working with steel .
+Reference 4: a man is at his job working Construction .
+Reference 5: A construction worker is laboring .
+
+[4] Image: 4108380768.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: A man drags a young boy in swim trunks into the surf at what appears to be a beach in a tropical location .
+Reference 2: A man in dark swimming trunks is playing with a boy in red swimming trunks on the beach .
+Reference 3: A man drags a young boy by his arm on the beach of an ocean .
+Reference 4: An adult and a child playing in the water at the beach .
+Reference 5: A man dragging a young boy by the hand at the beach .
+
+[5] Image: 4766439161.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: This is a gas station with a bright sign displaying the price of gasoline .
+Reference 2: On a foggy night , a gas station displays the price of gas .
+Reference 3: A gas station that costs $ 2.52 and nine-tenths a gallon .
+Reference 4: A gas station name m&h with gas the price of $ 2.52 .
+Reference 5: A neon gas station sign at night .
+
+[6] Image: 3647750811.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: a black and white dog is wearing a red collar whilst walking on the grass .
+Reference 2: Black , brown and white dog crouches on three legs in the grass .
+Reference 3: The dog with the red collar is white , black , and brown .
+Reference 4: A multicolor dog in a red collar crouching on the grass .
+Reference 5: A dog is running awkwardly .
+
+[7] Image: 3867804763.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: An elderly man dressed in a red and blue plaid shirt and brown camouflage cap is watching an event while eating a snack from a plastic bag on his lap .
+Reference 2: An older gentleman , in a red plaid shirt and hunting cap , eats a piece of food from his bag .
+Reference 3: An elderly man with a camouflage hat and plaid jacket sitting in a chair .
+Reference 4: An elderly man sitting in a chair , eating some snacks .
+Reference 5: An older man in a flannel shirt , sitting down .
+
+[8] Image: 3722971835.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: A group of children with bright smiles on their faces pose with a backdrop of a beautiful sea and the sunset .
+Reference 2: Eight smiling Asian people are sitting cross-legged on the ground with their hands together .
+Reference 3: Children are led in a cultural ceremony by the water .
+Reference 4: A group of people sitting on a dock in a yoga pose .
+Reference 5: An Indian group are praying on a deck by water .
+
+[9] Image: 5858851.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: A man on a horse tries to rope a calf in front of a crowd at the rodeo .
+Reference 2: A cowboy on a horse trying to lasso a bull at a rodeo .
+Reference 3: Cowboy at a rodeo hurls his lasso at a young bull .
+Reference 4: A cowboy on a horse at a rodeo .
+Reference 5: A man on a horse lassoing .
+
+[10] Image: 3715423893.jpg
+Prediction: a man in a blue shirt is sitting on a bench
+Reference 1: Octopus-like sand sculpture appears in the foreground , while a woman is shown mid-step in the background .
+Reference 2: An abstract sand sculpture on a beach with a woman in the background .
+Reference 3: A woman travels by a large octopus sand sculpture on the beach .
+Reference 4: A sand sculpture with a woman running on the beach behind it .
+Reference 5: A woman is walking down a beach near a sand sculpture .
+
